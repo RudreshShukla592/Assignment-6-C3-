@@ -22,19 +22,19 @@ nav{
     justify-content: space-between;
     font-family: reckless;
     padding: 0.7vw 1vw;
-    border-radius: 1.5vw;
+    /* border-radius: 1vw; */
     border: 1px solid black;
-    position: fixed;
-    top: 0;
+    position: sticky;
+    /* top: 0;
     left: 0;
-    z-index: 999;
+    z-index: 999; */
 }
 .nav-p1{
     display: flex;
     gap: 1rem;
     font-size: 1.2rem;
     
-    width: 33%;
+    width: 30%;
 }
 .nav-p1 h3{
     font-weight: 200;
@@ -64,8 +64,41 @@ nav{
 }
 #section-1{
     width: 100%;
-    height: 100vh;
+    height: 80vh;
     background-image:url(https://www.twoleavestea.com/cdn/shop/files/AlpineBerry.webp?v=1774284236&width=2700.0);
     background-size: cover;
     background-position: center;
+    display: flex;
+    align-items: start;
+    flex-direction: column;
+    justify-content: end;
+    color: white;
+    font-family: reckless;
+    padding: 2rem;
+    gap: 1rem;
+}
+#section-1 h1{
+    font-size: 5rem;
+    max-width: 30vw;
+    font-weight: 300;
+}
+#section-1 p{
+    max-width: 35vw;
+    font-size: 1rem;
+    font-weight: 300;
+}
+#section-1 button{
+    background-color: #2A2857;
+    color: white;
+    padding: 1vw 4vw;
+    font-size: 1rem;
+    border-radius: 1.5rem;
+    border: none;
+    font-weight: 500;
+}
+@media (min-width:768px) {
+ 
+}
+@media (min-width:1024px) {
+ 
 }
